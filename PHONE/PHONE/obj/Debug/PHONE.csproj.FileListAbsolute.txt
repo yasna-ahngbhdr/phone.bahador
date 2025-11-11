@@ -1,0 +1,9 @@
+C:\Users\YRC\Desktop\yasna.ahngbhdr\PHONE\PHONE\bin\Debug\PHONE.exe.config
+C:\Users\YRC\Desktop\yasna.ahngbhdr\PHONE\PHONE\bin\Debug\PHONE.exe
+C:\Users\YRC\Desktop\yasna.ahngbhdr\PHONE\PHONE\bin\Debug\PHONE.pdb
+C:\Users\YRC\Desktop\yasna.ahngbhdr\PHONE\PHONE\obj\Debug\PHONE.csprojAssemblyReference.cache
+C:\Users\YRC\Desktop\yasna.ahngbhdr\PHONE\PHONE\obj\Debug\PHONE.Properties.Resources.resources
+C:\Users\YRC\Desktop\yasna.ahngbhdr\PHONE\PHONE\obj\Debug\PHONE.csproj.GenerateResource.cache
+C:\Users\YRC\Desktop\yasna.ahngbhdr\PHONE\PHONE\obj\Debug\PHONE.csproj.CoreCompileInputs.cache
+C:\Users\YRC\Desktop\yasna.ahngbhdr\PHONE\PHONE\obj\Debug\PHONE.exe
+C:\Users\YRC\Desktop\yasna.ahngbhdr\PHONE\PHONE\obj\Debug\PHONE.pdb
